@@ -1,5 +1,7 @@
 # When scaling changes conservation priorities
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22911985.svg)](https://doi.org/10.5281/zenodo.22911985)
+
 Simulation code and results for:
 
 > Oleson, K. L. L., Trauernicht, C., Parsons, E. W., and Lonsdorf, E. When scaling changes conservation priorities: evaluating normalization choices in spatial decision analysis. Submitted to *Ecological Solutions and Evidence*.
@@ -56,7 +58,11 @@ Wide-design results quoted in the text are in the rows of `results/scaling_exper
 
 ## Earlier versions
 
-Versions 1.0.0 and 1.1.0 of this repository hold code for an earlier, superseded manuscript on normalization in conservation MCDA. That code, including the concentration-ratio diagnostic and the Puʻuwaʻawaʻa normalization comparison, is not used in this paper. The Puʻuwaʻawaʻa normalization comparison now lives in [olesonlab/puuwaawaa-sdm](https://github.com/olesonlab/puuwaawaa-sdm). The earlier versions remain available from Zenodo.
+Versions 1.0.0 and 1.1.0 of this repository hold code for an earlier, superseded manuscript on normalization in conservation MCDA. That code, including the concentration-ratio diagnostic and the Puʻuwaʻawaʻa normalization comparison, is not used in this paper. The Puʻuwaʻawaʻa normalization comparison now lives in [olesonlab/puuwaawaa-sdm](https://github.com/olesonlab/puuwaawaa-sdm). The earlier versions remain available on Zenodo: open https://doi.org/10.5281/zenodo.22911985 and choose 1.0.0 or 1.1.0 from the record's version list.
+
+## Citation
+
+To cite the code, use its Zenodo archive: https://doi.org/10.5281/zenodo.22911985. This DOI always points to the latest release; each release also has its own DOI.
 
 ## License
 

@@ -58,7 +58,7 @@ Wide-design results quoted in the text are in the rows of `results/scaling_exper
 
 ## Earlier versions
 
-Versions 1.0.0 and 1.1.0 of this repository hold code for an earlier, superseded manuscript on normalization in conservation MCDA. That code, including the concentration-ratio diagnostic and the Puʻuwaʻawaʻa normalization comparison, is not used in this paper. The Puʻuwaʻawaʻa normalization comparison now lives in [olesonlab/puuwaawaa-sdm](https://github.com/olesonlab/puuwaawaa-sdm). The earlier versions remain available on Zenodo: open https://doi.org/10.5281/zenodo.22911985 and choose 1.0.0 or 1.1.0 from the record's version list.
+Versions 1.0.0 and 1.1.0 of this repository hold code for an earlier, superseded manuscript on normalization in conservation MCDA. That code, including the concentration-ratio diagnostic and the Puʻuwaʻawaʻa normalization comparison, is not used in this paper. The Puʻuwaʻawaʻa normalization comparison now lives in [olesonlab/puuwaawaa-sdm](https://github.com/olesonlab/puuwaawaa-sdm). The earlier versions remain available on Zenodo: open https://doi.org/10.5281/zenodo.22911985 and choose 1.0.0 or 1.1.0 from the record's version list. Those versions define `normalize_vector` twice, and their README describes the wrong one. Every vector result from that code, in the earlier manuscript and in the Puʻuwaʻawaʻa normalization comparison, used the function in `src/normalization_comparison.py`, which divides the whole score matrix by its Euclidean norm; the column-wise function in `src/normalization_methods.py` is used only by `src/tradeoff_frontier.py`, which produced no reported result.
 
 ## Citation
 
